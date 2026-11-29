@@ -16,13 +16,13 @@ body {
 
 /* Navigation bar */
 #nav {
-    min-height: 85px;
+    height: 85px;
     background-color: blueviolet;
     color: white;
     padding: 12px 25px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items:center;
     gap: 20px;
 }
 .medi{
@@ -36,7 +36,7 @@ body {
     margin-bottom: 5px;
 }
 
-#contact p {
+#contact p{
     font-size: 13px;
 }
 
@@ -65,15 +65,15 @@ body {
 }
 
 #portfolioimg {
-    width: 280px;
-    height: 280px;
-    object-fit: cover;
+    width: 400px;
+    height: 400px;
+    /* object-fit: cover; */
     border-radius: 50%;
     border: 4px solid blueviolet;
 }
 
 #content {
-    max-width: 550px;
+    width: 1000px;
 }
 
 #content h2 {
@@ -96,7 +96,7 @@ hr {
     background-color: #dddddd;
 }
 
-/* Common section heading */
+/* Common*/
 .section-heading {
     color: blueviolet;
     font-size: 25px;
@@ -107,17 +107,17 @@ hr {
 #skills {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
     gap: 25px;
     padding: 15px 5% 35px;
 }
 
 .icons {
     width: 170px;
-    min-height: 190px;
+    height: 190px;
     border: 1px solid #cccccc;
     border-radius: 7px;
-    box-shadow: 0 4px 10px #dddddd;
+    box-shadow: 0 4px 10px #010002;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -148,7 +148,7 @@ hr {
     padding: 5px 5% 20px;
 }
 
-.project-card {
+.project {
     border: 1px solid #cccccc;
     border-left: 5px solid blueviolet;
     border-radius: 5px;
@@ -157,12 +157,12 @@ hr {
     box-shadow: 0 3px 8px #eeeeee;
 }
 
-.project-card h3 {
+.project h3 {
     color: blueviolet;
     margin-bottom: 10px;
 }
 
-.project-card p {
+.project {
     color: #666666;
     line-height: 1.5;
 }
@@ -195,7 +195,7 @@ hr {
 
 #message {
     height: 110px;
-    resize: vertical;
+    resize:none;
 }
 
 button {
@@ -203,9 +203,9 @@ button {
     padding: 10px;
     background-color: blueviolet;
     color: white;
-    border: none;
+    
     border-radius: 5px;
-    cursor: pointer;
+    cursor:pointer;
 }
 
 button:hover {
@@ -214,7 +214,7 @@ button:hover {
 
 .visitor-heading {
     color: blueviolet;
-    margin: 30px 0 15px;
+    margin: 30px 0 30px;
 }
 
 .comment {
@@ -225,14 +225,14 @@ button:hover {
     max-width: 750px;
 }
 
-.comment strong {
+.comment strong{
     color: blueviolet;
 }
 
 .comment p {
     margin-top: 7px;
     line-height: 1.5;
-    overflow-wrap: anywhere;
+    /* overflow-wrap: anywhere; */
 }
 
 .empty-message {
@@ -249,7 +249,7 @@ button:hover {
     text-align: center;
 }
 
-#customAlert::backdrop {
+/* #customAlert::backdrop {
     background-color: rgba(0, 0, 0, 0.5);
 }
 
@@ -260,9 +260,9 @@ button:hover {
 
 #customAlert p {
     margin-bottom: 18px;
-}
+} */
 
-/* Back to top and footer */
+/* Arrow */
 #arrowup {
     position: fixed;
     right: 20px;
@@ -279,33 +279,6 @@ footer {
     color: white;
     text-align: center;
     padding: 18px;
-    font-size: 14px;
+    font-size: 10px;
 }
 
-/* Simple mobile layout */
-@media (max-width: 700px) {
-    #nav {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    #pages {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    #about {
-        flex-direction: column;
-        text-align: center;
-        gap: 25px;
-    }
-
-    #portfolioimg {
-        width: 220px;
-        height: 220px;
-    }
-
-    .section-heading {
-        text-align: center;
-    }
-}
