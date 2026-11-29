@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Navigation bar */
+#nav {
+    min-height: 85px;
+    background-color: blueviolet;
+    color: white;
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.medi{
+    text-decoration: none;
+    color:white;
+}
+
+#heading {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#contact p {
+    font-size: 13px;
+}
+
+#pages {
+    display: flex;
+    gap: 30px;
+}
+
+.pages {
+    color: white;
+    text-decoration: none;
+}
+
+.pages:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* About section */
+#about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    padding: 45px 8%;
+}
+
+#portfolioimg {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid blueviolet;
+}
+
+#content {
+    max-width: 550px;
+}
+
+#content h2 {
+    color: blueviolet;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #666666;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+hr {
+    width: 90%;
+    margin: 20px auto;
+    border: 0;
+    height: 2px;
+    background-color: #dddddd;
+}
+
+/* Common section heading */
+.section-heading {
+    color: blueviolet;
+    font-size: 25px;
+    margin: 30px 5%;
+}
+
+/* Skills section */
+#skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 15px 5% 35px;
+}
+
+.icons {
+    width: 170px;
+    min-height: 190px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    box-shadow: 0 4px 10px #dddddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.icons img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.info {
+    color: blueviolet;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.level {
+    color: #777777;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Projects section */
+#projects {
+    padding: 5px 5% 20px;
+}
+
+.project-card {
+    border: 1px solid #cccccc;
+    border-left: 5px solid blueviolet;
+    border-radius: 5px;
+    padding: 18px;
+    margin: 15px 0;
+    box-shadow: 0 3px 8px #eeeeee;
+}
+
+.project-card h3 {
+    color: blueviolet;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #666666;
+    line-height: 1.5;
+}
+
+/* Visitor comment form */
+.comment-intro {
+    margin: 0 5%;
+    color: #666666;
+}
+
+#recommendation {
+    padding: 20px 5% 40px;
+}
+
+#commentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 750px;
+}
+
+#name, #message {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaaaaa;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+#message {
+    height: 110px;
+    resize: vertical;
+}
+
+button {
+    width: 110px;
+    padding: 10px;
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5c1a9b;
+}
+
+.visitor-heading {
+    color: blueviolet;
+    margin: 30px 0 15px;
+}
+
+.comment {
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 10px;
+    max-width: 750px;
+}
+
+.comment strong {
+    color: blueviolet;
+}
+
+.comment p {
+    margin-top: 7px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.empty-message {
+    color: #777777;
+}
+
+/* Popup */
+#customAlert {
+    width: 300px;
+    padding: 25px;
+    margin: auto;
+    border: 2px solid blueviolet;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#customAlert::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#customAlert h3 {
+    color: blueviolet;
+    margin-bottom: 12px;
+}
+
+#customAlert p {
+    margin-bottom: 18px;
+}
+
+/* Back to top and footer */
+#arrowup {
+    position: fixed;
+    right: 20px;
+    bottom: 25px;
+}
+
+#arrowup img {
+    width: 35px;
+    height: 35px;
+}
+
+footer {
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+/* Simple mobile layout */
+@media (max-width: 700px) {
+    #nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #pages {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #about {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    #portfolioimg {
+        width: 220px;
+        height: 220px;
+    }
+
+    .section-heading {
+        text-align: center;
+    }
+}

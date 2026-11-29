@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aakash Verma | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <div id="nav">
+        <div id="contact">
+            <p id="heading">Aakash Verma</p>
+            <a href="https://www.linkedin.com/in/aakash-verma-4019413b9/" target="_blank" rel="noopener" class="medi">LinkedIn ↗</a>
+            <a href="https://github.com/2008aakashverma-cell" target="_blank" rel="noopener" class="medi">GitHub ↗</a>
+        </div>
+
+        <div id="pages">
+            <a class="pages" href="#about">About</a>
+            <a class="pages" href="#skills">Skills</a>
+            <a class="pages" href="#projects">Projects</a>
+            <a class="pages" href="#recommendation">Comments</a>
+        </div>
+    </div>
+
+    <!-- About section -->
+    <div id="about">
+        <img id="portfolioimg" src="images/profile.png" alt="Aakash Verma">
+
+        <div id="content">
+            <h2>Hi, I'm Aakash!</h2>
+            <p class="description">
+                I am a first-year B.Tech Computer Science student at KIET Group of Institutions.
+                I am learning programming and web development step by step. I enjoy exploring
+                new technologies, solving problems and creating simple websites. My goal is to
+                improve my skills and become a good software developer.
+            </p>
+            <p class="description">
+              I consider myself a responsible person, a good learner and
+              someone who enjoys meeting new people. I like sharing ideas,
+              taking responsibility and collaborating with smart minds.
+            </p>
+            `<div class="stats-grid">
+            <div class="description"><strong>92%</strong><span>Class 12 (CBSE)</span></div>
+            <div class="description"><strong>94%</strong><span>Class 10</span></div>
+            <div class="description"><strong>2+</strong><span>Hackathon experiences</span></div>
+            <div class="description"><strong>∞</strong><span>Things to learn</span></div>
+          </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Skills section -->
+    <h2 class="section-heading" id="skills-heading">My Skills</h2>
+    <div id="skills">
+        <div class="icons">
+            <img src="images/html.png" alt="HTML">
+            <p class="info">HTML</p>
+            <p class="level">Beginner</p>
+        </div>
+
+        <div class="icons">
+            <img src="images/css.png" alt="CSS">
+            <p class="info">CSS</p>
+            <p class="level">Beginner</p>
+        </div>
+
+        <div class="icons">
+            <img src="images/javascript.png" alt="JavaScript">
+            <p class="info">JavaScript</p>
+            <p class="level">Beginner</p>
+        </div>
+
+        <div class="icons">
+            <img src="images/cpp.png" alt="C++">
+            <p class="info">C++</p>
+            <p class="level">Beginner</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Projects section -->
+    <div id="projects">
+        <h2 class="section-heading">My Projects</h2>
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A simple website about me, my skills and my projects. I created this
+                portfolio using HTML, CSS and JavaScript as my college project.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>C++ Practice Programs</h3>
+            <p>
+                A collection of beginner programs made while learning C++, including
+                loops, arrays, number-based problems and basic pattern programs.
+            </p>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Comments section -->
+    <h2 class="section-heading">Leave a Comment</h2>
+    <p class="comment-intro">Thank you for visiting my portfolio. You can share your feedback below.</p>
+
+    <div id="recommendation">
+        <form id="commentForm">
+            <input type="text" id="name" placeholder="Your name" maxlength="40" required>
+            <textarea id="message" placeholder="Write your comment..." maxlength="500" required></textarea>
+            <button type="submit">SUBMIT</button>
+        </form>
+
+        <h3 class="visitor-heading">Visitor Comments</h3>
+        <div id="commentList">
+            <p class="empty-message">No comments yet. Be the first to comment!</p>
+        </div>
+    </div>
+
+    <!-- Thank you popup -->
+    <dialog id="customAlert">
+        <h3>Thank You!</h3>
+        <p>Your comment has been added on this browser.</p>
+        <button id="closeModalBtn">OK</button>
+    </dialog>
+
+    <!-- Back to top button -->
+    <div id="arrow">
+        <a href="#nav" id="arrowup">
+            <img src="images/up-arrow.png" alt="Back to top">
+        </a>
+    </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Designed & built by Aakash Verma</p>
+      <p>© <span id="year"></span> | Made with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
